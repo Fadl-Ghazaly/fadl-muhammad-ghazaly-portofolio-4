@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami - TravelID</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="logo">TravelID</div>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinasi</a>
+                <a href="contact.html" class="active">Kontak</a>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="contact-hero">
+        <h1>Hubungi Kami</h1>
+        <p>Kami senang mendengar saran, pertanyaan, atau kerja sama dari Anda.</p>
+    </section>
+
+    <section class="contact-form-section">
+        <form id="contactForm">
+            <label>Nama:</label>
+            <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+
+            <label>Email:</label>
+            <input type="email" id="email" placeholder="Masukkan email aktif" required>
+
+            <label>Pesan:</label>
+            <textarea id="message" placeholder="Tulis pesan Anda di sini..." required></textarea>
+
+            <button type="submit">Kirim Pesan</button>
+            <p id="successMessage">Pesan berhasil dikirim!</p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Portofolio Pariwisata - TravelID</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
